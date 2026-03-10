@@ -1,2 +1,6 @@
 Ingesting iot data here in this file
+<<<<<<< HEAD
 Ingesting data into master branch
+=======
+Ingesting more data into this file
+>>>>>>> feature-vasam
